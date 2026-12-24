@@ -60,15 +60,14 @@ h2{font-size:26px;color:#ffd93d;margin:34px 0 12px;text-align:center}
     <div class="preco">CADA UM R$ 19,90</div>
     <p class="sub">Pix, cartão ou boleto • pagamento seguro pela Kiwify</p>
     <p class="video-label">▶️ VÍDEO DOS JOGOS FUNCIONANDO</p>
-    <button class="btn-som" id="btnSom" type="button">🔊 LIGAR SOM<br>OUVIR A NARRAÇÃO</button>
     <div class="video-box">
-      <video id="videoJogos" controls autoplay muted loop playsinline preload="auto" poster="assets/tela-turminha.jpg?v=3" src="assets/video-jogos.mp4?v=3"></video>
+      <video id="videoJogos" controls autoplay loop playsinline preload="auto" poster="assets/tela-turminha.jpg?v=4" src="assets/video-jogos.mp4?v=4"></video>
       <div class="legenda" id="legenda">🎮 Jogos para crianças! Cada um R$ 19,90</div>
     </div>
-    <p class="sub">Aperta o botão amarelo 👆 para ouvir a narração e a musiquinha explicando cada jogo. A legenda grande acompanha o vídeo.</p>
+    <p class="sub" id="avisoSom">🔊 O vídeo já fala com narração e musiquinha explicando cada jogo, com legenda grande.</p>
     <script>
     (function(){
-      var v=document.getElementById('videoJogos'),b=document.getElementById('btnSom'),l=document.getElementById('legenda');
+      var v=document.getElementById('videoJogos'),l=document.getElementById('legenda'),a=document.getElementById('avisoSom');
       var cenas=[
         [0,'🎮 Jogos para crianças! Pra aprender brincando! Cada um R$ 19,90'],
         [6,'🏍️ Turminha da Motoquinha: Corrida das Estrelas + Memória — R$ 19,90'],
@@ -80,12 +79,34 @@ h2{font-size:26px;color:#ffd93d;margin:34px 0 12px;text-align:center}
       ];
       function atualiza(){var t=v.currentTime,txt=cenas[0][1];for(var i=0;i<cenas.length;i++){if(t>=cenas[i][0])txt=cenas[i][1];}if(l.textContent!==txt)l.textContent=txt;}
       v.addEventListener('timeupdate',atualiza);v.addEventListener('seeked',atualiza);
-      b.addEventListener('click',function(){
-        v.muted=false;v.volume=1;v.currentTime=0;
-        var pr=v.play();if(pr&&pr.catch)pr.catch(function(){});
-        b.innerHTML='🔊 SOM LIGADO!<br>OUÇA A NARRAÇÃO 🎵';b.classList.add('ligado');
-      });
-      v.addEventListener('volumechange',function(){if(!v.muted){b.innerHTML='🔊 SOM LIGADO!<br>OUÇA A NARRAÇÃO 🎵';b.classList.add('ligado');}});
+      var somLigado=false;
+      function ligaSom(reinicia){
+        if(somLigado)return;
+        v.muted=false;v.volume=1;
+        if(reinicia){try{v.currentTime=0;}catch(e){}}
+        var pr=v.play();
+        if(pr&&pr.then){pr.then(function(){somLigado=true;}).catch(function(){});}
+        else{somLigado=true;}
+      }
+      // 1) Tenta direto falando, sem apertar nada
+      v.muted=false;v.volume=1;
+      var tentativa=v.play();
+      if(tentativa&&tentativa.catch){
+        tentativa.then(function(){somLigado=true;}).catch(function(){
+          // Celular bloqueou som sem toque: toca mudo e qualquer toque na página liga o som do começo
+          v.muted=true;
+          var pr2=v.play();if(pr2&&pr2.catch)pr2.catch(function(){});
+          a.textContent='🔊 Toque em qualquer lugar da tela para ouvir a narração e a musiquinha. A legenda grande acompanha o vídeo.';
+          document.addEventListener('pointerdown',function(e){
+            if(e.target.closest&&e.target.closest('a'))return;
+            ligaSom(true);
+          },{capture:true});
+          document.addEventListener('touchstart',function(e){
+            if(e.target.closest&&e.target.closest('a'))return;
+            ligaSom(true);
+          },{capture:true,passive:true});
+        });
+      }
     })();
     </script>
   </div>
@@ -93,10 +114,10 @@ h2{font-size:26px;color:#ffd93d;margin:34px 0 12px;text-align:center}
   <h2>📱 Telas reais dos jogos</h2>
   <p class="sub" style="text-align:center">É assim que cada jogo aparece no celular da criança:</p>
   <div class="galeria">
-    <figure><img src="assets/tela-turminha.jpg?v=3" alt="Tela real do Jogo Turminha da Motoquinha"><figcaption>🏍️ Turminha da Motoquinha</figcaption></figure>
-    <figure><img src="assets/tela-corrida.jpg?v=3" alt="Tela real do Jogo Corrida da Motoquinha"><figcaption>🏁 Corrida da Motoquinha</figcaption></figure>
-    <figure><img src="assets/tela-cores.jpg?v=3" alt="Tela real do Jogo Cores e Números"><figcaption>🌈 Cores e Números</figcaption></figure>
-    <figure><img src="assets/tela-memoria.jpg?v=3" alt="Tela real do Jogo Memória dos Bichinhos"><figcaption>🐶 Memória dos Bichinhos</figcaption></figure>
+    <figure><img src="assets/tela-turminha.jpg?v=4" alt="Tela real do Jogo Turminha da Motoquinha"><figcaption>🏍️ Turminha da Motoquinha</figcaption></figure>
+    <figure><img src="assets/tela-corrida.jpg?v=4" alt="Tela real do Jogo Corrida da Motoquinha"><figcaption>🏁 Corrida da Motoquinha</figcaption></figure>
+    <figure><img src="assets/tela-cores.jpg?v=4" alt="Tela real do Jogo Cores e Números"><figcaption>🌈 Cores e Números</figcaption></figure>
+    <figure><img src="assets/tela-memoria.jpg?v=4" alt="Tela real do Jogo Memória dos Bichinhos"><figcaption>🐶 Memória dos Bichinhos</figcaption></figure>
   </div>
 
   <h2>Como funciona? É simples!</h2>
@@ -111,7 +132,7 @@ h2{font-size:26px;color:#ffd93d;margin:34px 0 12px;text-align:center}
   <h2>Escolha o jogo 👇</h2>
 
   <div class="jogo">
-    <img src="assets/tela-turminha.jpg?v=3" alt="Jogo Turminha da Motoquinha">
+    <img src="assets/tela-turminha.jpg?v=4" alt="Jogo Turminha da Motoquinha">
     <div class="txt">
       <h3>🏍️ Jogo Turminha da Motoquinha</h3>
       <p>Corrida das Estrelas com a Motoquinha e a Corujinha Lili!</p>
@@ -127,7 +148,7 @@ h2{font-size:26px;color:#ffd93d;margin:34px 0 12px;text-align:center}
   </div>
 
   <div class="jogo">
-    <img src="assets/tela-corrida.jpg?v=3" alt="Jogo Corrida da Motoquinha">
+    <img src="assets/tela-corrida.jpg?v=4" alt="Jogo Corrida da Motoquinha">
     <div class="txt">
       <h3>🏁 Jogo Corrida da Motoquinha</h3>
       <p>Corrida emocionante desviando dos obstáculos da pista!</p>
@@ -143,7 +164,7 @@ h2{font-size:26px;color:#ffd93d;margin:34px 0 12px;text-align:center}
   </div>
 
   <div class="jogo">
-    <img src="assets/tela-cores.jpg?v=3" alt="Jogo Cores e Números Turminha">
+    <img src="assets/tela-cores.jpg?v=4" alt="Jogo Cores e Números Turminha">
     <div class="txt">
       <h3>🌈 Jogo Cores e Números Turminha</h3>
       <p>Aprender cores, números e formas brincando — são 10 atividades!</p>
@@ -159,7 +180,7 @@ h2{font-size:26px;color:#ffd93d;margin:34px 0 12px;text-align:center}
   </div>
 
   <div class="jogo">
-    <img src="assets/tela-memoria.jpg?v=3" alt="Jogo Memória dos Bichinhos">
+    <img src="assets/tela-memoria.jpg?v=4" alt="Jogo Memória dos Bichinhos">
     <div class="txt">
       <h3>🐶 Jogo Memória dos Bichinhos</h3>
       <p>O clássico jogo da memória com bichinhos fofos e cartas bem grandes!</p>
@@ -175,7 +196,7 @@ h2{font-size:26px;color:#ffd93d;margin:34px 0 12px;text-align:center}
   </div>
 
   <div class="pers">
-    <img src="assets/personalizado.jpg?v=3" alt="Jogo personalizado para o seu filho">
+    <img src="assets/personalizado.jpg?v=4" alt="Jogo personalizado para o seu filho">
     <div class="txt">
       <h3>✨ JOGO PERSONALIZADO</h3>
       <p>Eu crio <b>qualquer jogo pro seu filho</b>, do gosto dos pais, do jeito que vocês quiserem, pra qualquer segmento!</p>
