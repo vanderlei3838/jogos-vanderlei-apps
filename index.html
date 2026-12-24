@@ -15,6 +15,7 @@ body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background
 .wrap{max-width:640px;margin:0 auto;padding:0 16px 110px}
 .hero{text-align:center;padding:22px 0 8px}
 .hero img.capa{width:100%;max-width:420px;border-radius:22px;box-shadow:0 14px 40px rgba(0,0,0,.5)}
+.galeria{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}.galeria figure{background:#fff;border-radius:16px;overflow:hidden;color:#14213d}.galeria img{width:100%;display:block}.galeria figcaption{font-weight:800;padding:10px;font-size:15px}.video-label{font-size:20px;font-weight:900;color:#ffd93d;margin-top:14px}
 h1{font-size:32px;line-height:1.15;margin:18px 0 8px;color:#ffd93d}
 .sub{font-size:18px;color:#dbe7ff}
 .preco{display:inline-block;background:#22c55e;color:#06280f;font-weight:900;font-size:22px;padding:10px 22px;border-radius:999px;margin:16px 0 6px}
@@ -47,13 +48,22 @@ h2{font-size:26px;color:#ffd93d;margin:34px 0 12px;text-align:center}
 <body>
 <div class="wrap">
   <div class="hero">
-    <img class="capa" src="assets/capa.jpg" alt="Jogos para crianças — Motoquinha e Corujinha Lili">
     <h1>JOGOS PARA CRIANÇAS!</h1>
     <p class="sub">Pra criança aprender brincando, direto no celular 📱</p>
     <div class="preco">CADA UM R$ 19,90</div>
     <p class="sub">Pix, cartão ou boleto • pagamento seguro pela Kiwify</p>
-    <video controls playsinline preload="metadata" poster="assets/capa.jpg" src="assets/video-jogos.mp4"></video>
-    <p class="sub">▶️ Aperta o play e veja os jogos funcionando</p>
+    <p class="video-label">▶️ VÍDEO DOS JOGOS FUNCIONANDO</p>
+    <video controls autoplay muted loop playsinline preload="auto" poster="assets/tela-turminha.jpg?v=2" src="assets/video-jogos.mp4?v=2"></video>
+    <p class="sub">O vídeo já começa tocando. Aperta o som 🔊 para ouvir a narração.</p>
+  </div>
+
+  <h2>📱 Telas reais dos jogos</h2>
+  <p class="sub" style="text-align:center">É assim que cada jogo aparece no celular da criança:</p>
+  <div class="galeria">
+    <figure><img src="assets/tela-turminha.jpg?v=2" alt="Tela real do Jogo Turminha da Motoquinha"><figcaption>🏍️ Turminha da Motoquinha</figcaption></figure>
+    <figure><img src="assets/tela-corrida.jpg?v=2" alt="Tela real do Jogo Corrida da Motoquinha"><figcaption>🏁 Corrida da Motoquinha</figcaption></figure>
+    <figure><img src="assets/tela-cores.jpg?v=2" alt="Tela real do Jogo Cores e Números"><figcaption>🌈 Cores e Números</figcaption></figure>
+    <figure><img src="assets/tela-memoria.jpg?v=2" alt="Tela real do Jogo Memória dos Bichinhos"><figcaption>🐶 Memória dos Bichinhos</figcaption></figure>
   </div>
 
   <h2>Como funciona? É simples!</h2>
@@ -68,7 +78,7 @@ h2{font-size:26px;color:#ffd93d;margin:34px 0 12px;text-align:center}
   <h2>Escolha o jogo 👇</h2>
 
   <div class="jogo">
-    <img src="assets/turminha.jpg" alt="Jogo Turminha da Motoquinha">
+    <img src="assets/tela-turminha.jpg?v=2" alt="Jogo Turminha da Motoquinha">
     <div class="txt">
       <h3>🏍️ Jogo Turminha da Motoquinha</h3>
       <p>Corrida das Estrelas com a Motoquinha e a Corujinha Lili!</p>
@@ -84,7 +94,7 @@ h2{font-size:26px;color:#ffd93d;margin:34px 0 12px;text-align:center}
   </div>
 
   <div class="jogo">
-    <img src="assets/corrida.jpg" alt="Jogo Corrida da Motoquinha">
+    <img src="assets/tela-corrida.jpg?v=2" alt="Jogo Corrida da Motoquinha">
     <div class="txt">
       <h3>🏁 Jogo Corrida da Motoquinha</h3>
       <p>Corrida emocionante desviando dos obstáculos da pista!</p>
@@ -100,7 +110,7 @@ h2{font-size:26px;color:#ffd93d;margin:34px 0 12px;text-align:center}
   </div>
 
   <div class="jogo">
-    <img src="assets/cores.jpg" alt="Jogo Cores e Números Turminha">
+    <img src="assets/tela-cores.jpg?v=2" alt="Jogo Cores e Números Turminha">
     <div class="txt">
       <h3>🌈 Jogo Cores e Números Turminha</h3>
       <p>Aprender cores, números e formas brincando — são 10 atividades!</p>
@@ -116,7 +126,7 @@ h2{font-size:26px;color:#ffd93d;margin:34px 0 12px;text-align:center}
   </div>
 
   <div class="jogo">
-    <img src="assets/memoria.jpg" alt="Jogo Memória dos Bichinhos">
+    <img src="assets/tela-memoria.jpg?v=2" alt="Jogo Memória dos Bichinhos">
     <div class="txt">
       <h3>🐶 Jogo Memória dos Bichinhos</h3>
       <p>O clássico jogo da memória com bichinhos fofos e cartas bem grandes!</p>
@@ -132,7 +142,7 @@ h2{font-size:26px;color:#ffd93d;margin:34px 0 12px;text-align:center}
   </div>
 
   <div class="pers">
-    <img src="assets/personalizado.jpg" alt="Jogo personalizado para o seu filho">
+    <img src="assets/personalizado.jpg?v=2" alt="Jogo personalizado para o seu filho">
     <div class="txt">
       <h3>✨ JOGO PERSONALIZADO</h3>
       <p>Eu crio <b>qualquer jogo pro seu filho</b>, do gosto dos pais, do jeito que vocês quiserem, pra qualquer segmento!</p>
