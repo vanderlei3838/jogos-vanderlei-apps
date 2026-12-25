@@ -9,59 +9,73 @@
 <meta property="og:description" content="Pra criança aprender brincando! Cada jogo R$ 19,90. Veja como funciona e escolha o seu.">
 <meta property="og:image" content="https://vanderlei3838.github.io/jogos-vanderlei-apps/assets/capa.jpg">
 <meta property="og:type" content="website">
+<meta name="theme-color" content="#071633">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:#0b1e4b;color:#fff;line-height:1.5}
-.wrap{max-width:640px;margin:0 auto;padding:0 16px 110px}
-.hero{text-align:center;padding:22px 0 8px}
-.hero img.capa{width:100%;max-width:420px;border-radius:22px;box-shadow:0 14px 40px rgba(0,0,0,.5)}
-.galeria{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}.galeria figure{background:#fff;border-radius:16px;overflow:hidden;color:#14213d}.galeria img{width:100%;display:block}.galeria figcaption{font-weight:800;padding:10px;font-size:15px}.video-label{font-size:20px;font-weight:900;color:#ffd93d;margin-top:14px}
-h1{font-size:32px;line-height:1.15;margin:18px 0 8px;color:#ffd93d}
-.sub{font-size:18px;color:#dbe7ff}
-.preco{display:inline-block;background:#22c55e;color:#06280f;font-weight:900;font-size:22px;padding:10px 22px;border-radius:999px;margin:16px 0 6px}
-.video-box{position:relative;width:100%;max-width:400px;margin:14px auto}
-video{width:100%;border-radius:20px;display:block;box-shadow:0 14px 40px rgba(0,0,0,.5);background:#000}
-.btn-som{display:block;width:100%;max-width:400px;margin:14px auto 4px;background:#ffd93d;color:#3a2a00;border:0;cursor:pointer;font-weight:900;font-size:24px;line-height:1.2;padding:18px 14px;border-radius:16px;box-shadow:0 7px 0 #d9a400;animation:pulsa 1.2s ease-in-out infinite}
-.btn-som:active{transform:translateY(4px);box-shadow:0 3px 0 #d9a400}
-.btn-som.ligado{background:#22c55e;color:#fff;box-shadow:0 7px 0 #15803d;animation:none}
-@keyframes pulsa{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
-.legenda{position:absolute;left:8px;right:8px;bottom:54px;background:rgba(0,0,0,.82);color:#ffd93d;font-weight:900;font-size:26px;line-height:1.25;text-align:center;padding:12px 10px;border-radius:14px;pointer-events:none;text-shadow:0 2px 3px #000}
-@media(max-width:420px){.legenda{font-size:23px}.btn-som{font-size:22px}}
-h2{font-size:26px;color:#ffd93d;margin:34px 0 12px;text-align:center}
-.passos{display:grid;gap:10px}
-.passo{background:#132c66;border:2px solid #2b4c9b;border-radius:16px;padding:14px 16px;font-size:17px}
-.passo b{color:#ffd93d}
-.jogo{background:#fff;color:#14213d;border-radius:22px;overflow:hidden;margin:22px 0;box-shadow:0 14px 40px rgba(0,0,0,.45)}
-.jogo img{width:100%;display:block}
-.jogo .txt{padding:18px}
-.jogo h3{font-size:24px;margin-bottom:8px}
-.jogo ul{margin:8px 0 14px 20px;font-size:16.5px}
-.jogo li{margin:5px 0}
-.valor{font-size:20px;font-weight:900;color:#15803d;margin-bottom:12px}
-.btn{display:block;text-align:center;background:#22c55e;color:#fff;font-weight:900;font-size:20px;text-decoration:none;padding:16px;border-radius:14px;box-shadow:0 6px 0 #15803d}
-.btn:active{transform:translateY(3px);box-shadow:0 3px 0 #15803d}
-.btn small{display:block;font-size:13px;font-weight:600;opacity:.95}
-.pers{background:linear-gradient(135deg,#6d28d9,#db2777);border-radius:22px;overflow:hidden;margin:22px 0;box-shadow:0 14px 40px rgba(0,0,0,.45)}
-.pers img{width:100%;display:block}
-.pers .txt{padding:18px}
-.pers h3{font-size:25px;color:#ffd93d;margin-bottom:8px}
-.pers p{font-size:17px;margin-bottom:12px}
-.faq{background:#132c66;border:2px solid #2b4c9b;border-radius:16px;padding:16px;margin:12px 0}
-.faq b{color:#ffd93d}
-.rodape{text-align:center;color:#b9cdf5;font-size:15px;margin-top:30px}
-.zap{position:fixed;left:12px;right:12px;bottom:12px;max-width:616px;margin:0 auto;background:#25d366;color:#06351a;font-weight:900;font-size:18px;text-align:center;text-decoration:none;padding:16px;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.5);z-index:9}
+html,body{overflow-x:hidden}
+body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:radial-gradient(120% 60% at 50% 0%,#14306e 0%,#0b214f 45%,#071633 100%);color:#fff6e0;line-height:1.55;min-height:100vh}
+img,video{max-width:100%}
+.wrap{max-width:640px;margin:0 auto;padding:0 16px 118px}
+.hero{text-align:center;padding:28px 0 6px}
+.selo{display:inline-block;letter-spacing:.22em;font-size:12.5px;font-weight:800;color:#e8b93e;border:1.5px solid rgba(232,185,62,.65);border-radius:999px;padding:7px 16px 7px 18px;background:rgba(7,22,51,.55)}
+h1{font-size:38px;line-height:1.12;margin:16px 0 6px;color:#fff6e0;font-weight:900}
+h1 .ouro{color:#e8b93e}
+.filete{width:84px;height:3px;border-radius:3px;background:linear-gradient(90deg,transparent,#e8b93e,transparent);margin:14px auto}
+.sub{font-size:18px;color:#d9e4fb}
+.preco{display:inline-block;background:linear-gradient(180deg,#f6d365,#e8b93e);color:#3a2a00;font-weight:900;font-size:23px;padding:12px 28px;border-radius:999px;margin:18px 0 8px;box-shadow:0 10px 26px rgba(232,185,62,.35),inset 0 1px 0 #fff8e0}
+.capa{width:100%;max-width:300px;border-radius:24px;border:3px solid #e8b93e;box-shadow:0 22px 50px rgba(0,0,0,.55);display:block;margin:18px auto 4px}
+.video-label{font-size:20px;font-weight:900;color:#e8b93e;margin-top:24px;letter-spacing:.02em}
+.video-box{width:100%;max-width:400px;margin:14px auto}
+video{width:100%;border-radius:22px;display:block;border:2px solid rgba(232,185,62,.55);box-shadow:0 18px 44px rgba(0,0,0,.55);background:#000}
+h2{font-size:27px;color:#fff6e0;margin:40px 0 6px;text-align:center;font-weight:900}
+h2 .ouro{color:#e8b93e}
+h2+.sub{text-align:center;margin-bottom:16px}
+.galeria{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+.galeria figure{background:#fff6e0;border:2px solid rgba(232,185,62,.7);border-radius:18px;overflow:hidden;color:#0b214f;box-shadow:0 12px 30px rgba(0,0,0,.4)}
+.galeria img{width:100%;display:block;aspect-ratio:540/760;object-fit:cover;object-position:50% 0}
+.galeria figcaption{font-weight:800;padding:11px 10px;font-size:15px;text-align:center}
+.passos{display:grid;gap:12px;margin-top:16px}
+.passo{display:flex;gap:14px;align-items:flex-start;background:linear-gradient(180deg,#10295c,#0b214f);border:1.5px solid rgba(232,185,62,.45);border-radius:18px;padding:16px;font-size:17px;color:#eef3ff;box-shadow:0 10px 26px rgba(0,0,0,.35)}
+.passo .num{flex:0 0 38px;width:38px;height:38px;border-radius:50%;background:linear-gradient(180deg,#f6d365,#e8b93e);color:#3a2a00;font-weight:900;font-size:19px;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 1px 0 #fff8e0}
+.passo b{color:#e8b93e}
+.jogo{background:#fff6e0;color:#0b214f;border:2px solid rgba(232,185,62,.8);border-radius:24px;overflow:hidden;margin:24px 0;box-shadow:0 20px 46px rgba(0,0,0,.5)}
+.jogo img.capa-jogo{width:100%;display:block;aspect-ratio:16/11;object-fit:cover;object-position:50% 42%}
+.jogo .txt{padding:20px}
+.jogo h3{font-size:25px;margin-bottom:8px;line-height:1.2}
+.jogo p{font-size:17px}
+.jogo ul{margin:10px 0 16px 20px;font-size:16.5px}
+.jogo li{margin:6px 0}
+.valor{font-size:24px;font-weight:900;color:#0b214f;margin-bottom:14px}
+.valor span{background:linear-gradient(180deg,#f6d365,#e8b93e);color:#3a2a00;padding:4px 16px;border-radius:999px}
+.btn{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:68px;text-align:center;background:linear-gradient(180deg,#27c46a,#159947);color:#fff;font-weight:900;font-size:21px;line-height:1.25;text-decoration:none;padding:16px;border-radius:16px;box-shadow:0 7px 0 #0d6e33,0 14px 28px rgba(21,153,71,.35)}
+.btn:active{transform:translateY(3px);box-shadow:0 4px 0 #0d6e33}
+.btn small{display:block;font-size:13.5px;font-weight:600;opacity:.95;margin-top:2px}
+.pers{background:linear-gradient(160deg,#10295c,#071633);border:2px solid #e8b93e;border-radius:24px;overflow:hidden;margin:24px 0;box-shadow:0 20px 46px rgba(0,0,0,.55)}
+.pers img.capa-jogo{width:100%;display:block;aspect-ratio:16/11;object-fit:cover;object-position:50% 24%}
+.pers .txt{padding:20px}
+.pers h3{font-size:26px;color:#e8b93e;margin-bottom:8px}
+.pers p{font-size:17px;margin-bottom:12px;color:#eef3ff}
+.pers .valor{color:#fff6e0}
+.faq{background:linear-gradient(180deg,#10295c,#0b214f);border:1.5px solid rgba(232,185,62,.45);border-radius:18px;padding:17px;margin:12px 0;font-size:16.5px;color:#eef3ff}
+.faq b{color:#e8b93e}
+.rodape{text-align:center;color:#b9cdf5;font-size:15px;margin-top:34px}
+.zap{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));max-width:616px;margin:0 auto;display:flex;align-items:center;justify-content:center;min-height:64px;background:linear-gradient(180deg,#2ee06f,#1db954);color:#06351a;font-weight:900;font-size:18.5px;text-align:center;text-decoration:none;padding:15px;border-radius:16px;box-shadow:0 12px 32px rgba(0,0,0,.55);z-index:9}
+@media(max-width:420px){h1{font-size:33px}.sub{font-size:17px}.btn{font-size:19.5px}.zap{font-size:17px}}
 </style>
 </head>
 <body>
 <div class="wrap">
   <div class="hero">
-    <h1>JOGOS PARA CRIANÇAS!</h1>
+    <span class="selo">VANDERLEI APPS</span>
+    <h1>Jogos para <span class="ouro">Crianças!</span></h1>
+    <div class="filete"></div>
     <p class="sub">Pra criança aprender brincando, direto no celular 📱</p>
     <div class="preco">CADA UM R$ 19,90</div>
     <p class="sub">Pix, cartão ou boleto • pagamento seguro pela Kiwify</p>
+    <img class="capa" src="assets/capa.jpg?v=7" alt="Jogos para Crianças — Vanderlei Apps, cada um R$ 19,90" fetchpriority="high" decoding="async">
     <p class="video-label">▶️ VÍDEO DOS JOGOS FUNCIONANDO</p>
     <div class="video-box">
-      <video id="videoJogos" controls loop playsinline preload="metadata" poster="assets/tela-turminha.jpg?v=6" data-src="assets/video-jogos.mp4?v=6"></video>
+      <video id="videoJogos" controls loop playsinline preload="none" poster="assets/tela-turminha.jpg?v=7" data-src="assets/video-jogos.mp4?v=7"></video>
     </div>
     <p class="sub" id="avisoSom">🔊 O vídeo já fala com narração e musiquinha explicando cada jogo, com legenda grande.</p>
     <script>
@@ -99,28 +113,28 @@ h2{font-size:26px;color:#ffd93d;margin:34px 0 12px;text-align:center}
     </script>
   </div>
 
-  <h2>📱 Telas reais dos jogos</h2>
-  <p class="sub" style="text-align:center">É assim que cada jogo aparece no celular da criança:</p>
+  <h2>📱 Telas reais dos <span class="ouro">jogos</span></h2>
+  <p class="sub">É assim que cada jogo aparece no celular da criança:</p>
   <div class="galeria">
-    <figure><img loading="lazy" decoding="async" src="assets/tela-turminha.jpg?v=6" alt="Tela real do Jogo Turminha da Motoquinha"><figcaption>🏍️ Turminha da Motoquinha</figcaption></figure>
-    <figure><img loading="lazy" decoding="async" src="assets/tela-corrida.jpg?v=6" alt="Tela real do Jogo Corrida da Motoquinha"><figcaption>🏁 Corrida da Motoquinha</figcaption></figure>
-    <figure><img loading="lazy" decoding="async" src="assets/tela-cores.jpg?v=6" alt="Tela real do Jogo Cores e Números"><figcaption>🌈 Cores e Números</figcaption></figure>
-    <figure><img loading="lazy" decoding="async" src="assets/tela-memoria.jpg?v=6" alt="Tela real do Jogo Memória dos Bichinhos"><figcaption>🐶 Memória dos Bichinhos</figcaption></figure>
+    <figure><img loading="lazy" decoding="async" src="assets/tela-turminha.jpg?v=7" alt="Tela real do Jogo Turminha da Motoquinha"><figcaption>🏍️ Turminha da Motoquinha</figcaption></figure>
+    <figure><img loading="lazy" decoding="async" src="assets/tela-corrida.jpg?v=7" alt="Tela real do Jogo Corrida da Motoquinha"><figcaption>🏁 Corrida da Motoquinha</figcaption></figure>
+    <figure><img loading="lazy" decoding="async" src="assets/tela-cores.jpg?v=7" alt="Tela real do Jogo Cores e Números"><figcaption>🌈 Cores e Números</figcaption></figure>
+    <figure><img loading="lazy" decoding="async" src="assets/tela-memoria.jpg?v=7" alt="Tela real do Jogo Memória dos Bichinhos"><figcaption>🐶 Memória dos Bichinhos</figcaption></figure>
   </div>
 
-  <h2>Como funciona? É simples!</h2>
+  <h2>Como funciona? <span class="ouro">É simples!</span></h2>
   <div class="passos">
-    <div class="passo"><b>1.</b> Escolha o jogo aqui embaixo e aperte o botão verde <b>QUERO ESSE JOGO</b>.</div>
-    <div class="passo"><b>2.</b> Pague do seu jeito: <b>Pix, cartão ou boleto</b>, na página segura da Kiwify.</div>
-    <div class="passo"><b>3.</b> Depois do pagamento confirmado, você recebe o acesso ao jogo. No Pix e no cartão é rapidinho; no boleto, depois que o banco confirma.</div>
-    <div class="passo"><b>4.</b> A criança abre no celular e já começa a jogar. Botões grandes, voz em português e sons divertidos!</div>
-    <div class="passo"><b>5.</b> Qualquer dúvida, chama no WhatsApp <b>(14) 99107-9747</b> que a gente ajuda.</div>
+    <div class="passo"><span class="num">1</span><span>Escolha o jogo aqui embaixo e aperte o botão verde <b>QUERO ESSE JOGO</b>.</span></div>
+    <div class="passo"><span class="num">2</span><span>Pague do seu jeito: <b>Pix, cartão ou boleto</b>, na página segura da Kiwify.</span></div>
+    <div class="passo"><span class="num">3</span><span>Depois do pagamento confirmado, você recebe o acesso ao jogo. No Pix e no cartão é rapidinho; no boleto, depois que o banco confirma.</span></div>
+    <div class="passo"><span class="num">4</span><span>A criança abre no celular e já começa a jogar. Botões grandes, voz em português e sons divertidos!</span></div>
+    <div class="passo"><span class="num">5</span><span>Qualquer dúvida, chama no WhatsApp <b>(14) 99107-9747</b> que a gente ajuda.</span></div>
   </div>
 
-  <h2>Escolha o jogo 👇</h2>
+  <h2>Escolha o <span class="ouro">jogo</span> 👇</h2>
 
   <div class="jogo">
-    <img loading="lazy" decoding="async" src="assets/tela-turminha.jpg?v=6" alt="Jogo Turminha da Motoquinha">
+    <img class="capa-jogo" loading="lazy" decoding="async" src="assets/turminha.jpg?v=7" alt="Capa do Jogo Turminha da Motoquinha">
     <div class="txt">
       <h3>🏍️ Jogo Turminha da Motoquinha</h3>
       <p>Corrida das Estrelas com a Motoquinha e a Corujinha Lili!</p>
@@ -130,13 +144,13 @@ h2{font-size:26px;color:#ffd93d;margin:34px 0 12px;text-align:center}
         <li>Tem também jogo da memória com 6 pares</li>
         <li>Ensina a regra de segurança: capacete sempre!</li>
       </ul>
-      <div class="valor">R$ 19,90</div>
+      <div class="valor"><span>R$ 19,90</span></div>
       <a class="btn" href="https://pay.kiwify.com.br/BLp811e">QUERO ESSE JOGO 🎮<small>Pagar no Pix, cartão ou boleto</small></a>
     </div>
   </div>
 
   <div class="jogo">
-    <img loading="lazy" decoding="async" src="assets/tela-corrida.jpg?v=6" alt="Jogo Corrida da Motoquinha">
+    <img class="capa-jogo" loading="lazy" decoding="async" src="assets/corrida.jpg?v=7" alt="Capa do Jogo Corrida da Motoquinha">
     <div class="txt">
       <h3>🏁 Jogo Corrida da Motoquinha</h3>
       <p>Corrida emocionante desviando dos obstáculos da pista!</p>
@@ -146,13 +160,13 @@ h2{font-size:26px;color:#ffd93d;margin:34px 0 12px;text-align:center}
         <li>Som de motor e efeitos que a criança adora</li>
         <li>Dentro dele ainda tem Cores e Números e Memória dos Bichinhos</li>
       </ul>
-      <div class="valor">R$ 19,90</div>
+      <div class="valor"><span>R$ 19,90</span></div>
       <a class="btn" href="https://pay.kiwify.com.br/se6NBoV">QUERO ESSE JOGO 🎮<small>Pagar no Pix, cartão ou boleto</small></a>
     </div>
   </div>
 
   <div class="jogo">
-    <img loading="lazy" decoding="async" src="assets/tela-cores.jpg?v=6" alt="Jogo Cores e Números Turminha">
+    <img class="capa-jogo" loading="lazy" decoding="async" src="assets/cores.jpg?v=7" alt="Capa do Jogo Cores e Números Turminha">
     <div class="txt">
       <h3>🌈 Jogo Cores e Números Turminha</h3>
       <p>Aprender cores, números e formas brincando — são 10 atividades!</p>
@@ -162,13 +176,13 @@ h2{font-size:26px;color:#ffd93d;margin:34px 0 12px;text-align:center}
         <li>Qual Tem Mais, Somar Brincando e Números de 1 a 10</li>
         <li>Voz em português falando com a criança, confetes e estrelas a cada acerto</li>
       </ul>
-      <div class="valor">R$ 19,90</div>
+      <div class="valor"><span>R$ 19,90</span></div>
       <a class="btn" href="https://pay.kiwify.com.br/jBdz9CC">QUERO ESSE JOGO 🎮<small>Pagar no Pix, cartão ou boleto</small></a>
     </div>
   </div>
 
   <div class="jogo">
-    <img loading="lazy" decoding="async" src="assets/tela-memoria.jpg?v=6" alt="Jogo Memória dos Bichinhos">
+    <img class="capa-jogo" loading="lazy" decoding="async" src="assets/memoria.jpg?v=7" alt="Capa do Jogo Memória dos Bichinhos">
     <div class="txt">
       <h3>🐶 Jogo Memória dos Bichinhos</h3>
       <p>O clássico jogo da memória com bichinhos fofos e cartas bem grandes!</p>
@@ -178,23 +192,23 @@ h2{font-size:26px;color:#ffd93d;margin:34px 0 12px;text-align:center}
         <li>Conta os pares, as jogadas e o tempo — e guarda o recorde</li>
         <li>Quando acerta, a voz fala o nome do bichinho!</li>
       </ul>
-      <div class="valor">R$ 19,90</div>
+      <div class="valor"><span>R$ 19,90</span></div>
       <a class="btn" href="https://pay.kiwify.com.br/Am11A1o">QUERO ESSE JOGO 🎮<small>Pagar no Pix, cartão ou boleto</small></a>
     </div>
   </div>
 
   <div class="pers">
-    <img loading="lazy" decoding="async" src="assets/personalizado.jpg?v=6" alt="Jogo personalizado para o seu filho">
+    <img class="capa-jogo" loading="lazy" decoding="async" src="assets/personalizado.jpg?v=7" alt="Jogo personalizado para o seu filho">
     <div class="txt">
       <h3>✨ JOGO PERSONALIZADO</h3>
       <p>Eu crio <b>qualquer jogo pro seu filho</b>, do gosto dos pais, do jeito que vocês quiserem, pra qualquer segmento!</p>
       <p>Depois do pagamento, a gente combina o tema pelo WhatsApp e eu entrego o jogo completo, feito só pra ele.</p>
-      <div class="valor" style="color:#ffd93d">R$ 19,90</div>
+      <div class="valor"><span>R$ 19,90</span></div>
       <a class="btn" href="https://pay.kiwify.com.br/tRD3EfG">QUERO UM JOGO PERSONALIZADO ✨<small>Pagar no Pix, cartão ou boleto</small></a>
     </div>
   </div>
 
-  <h2>Dúvidas frequentes</h2>
+  <h2>Dúvidas <span class="ouro">frequentes</span></h2>
   <div class="faq"><b>Precisa baixar da loja de aplicativos?</b><br>Não. O jogo abre pelo link no celular, fácil e rápido.</div>
   <div class="faq"><b>Como eu pago?</b><br>No Pix, no cartão ou no boleto, na página segura da Kiwify. É só apertar o botão verde do jogo que você quer.</div>
   <div class="faq"><b>Quando recebo o jogo?</b><br>Depois que o pagamento é confirmado. No Pix e no cartão é rapidinho; no boleto, depois que o banco confirma o pagamento.</div>
